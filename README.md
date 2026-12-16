@@ -2,10 +2,12 @@
   <img src="assets/tiz-logo.png" alt="tiz — Top in Zig" width="360">
 </h1>
 
-Tiz is a terminal system monitor written in Zig for Linux and Apple Silicon
-macOS. It displays CPU, GPU, memory, disk, pressure, network, and process
-activity. Graphs use the Kitty graphics protocol when supported and fall
-back to Unicode Braille.
+I wanted to learn Zig, so I built **tiz**, a terminal system monitor heavily
+inspired by [btop](https://github.com/aristocratos/btop).
+
+Tiz runs on Linux and Apple Silicon macOS. It displays CPU, GPU, memory,
+disk, pressure, network, and process activity. Graphs use the Kitty graphics
+protocol when supported and fall back to Unicode Braille.
 
 ## Build and run
 
