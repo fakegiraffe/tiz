@@ -28,7 +28,7 @@ back to Unicode Braille if it can't detect graphics support or determine
 the exact cell size. See [graph settings and troubleshooting](docs/MANUAL.md#terminal-graphics).
 
 <p align="center">
-  <a href="assets/tiz.png"><img src="assets/tiz.png" width="820" alt="Tiz on Linux showing eight CPU cores, Intel Arc GPU activity, memory, disk and network graphs, and a process table focused on kitty"></a>
+  <a href="assets/tiz.png"><img src="assets/tiz.png" width="820" alt="Tiz on Linux showing eight CPU cores, Intel Arc GPU activity, memory, disk and network graphs, and a searchable process table focused on tiz"></a>
 </p>
 
 ## Build and run
