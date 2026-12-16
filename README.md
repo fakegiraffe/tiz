@@ -1,4 +1,6 @@
-# tiz
+<h1 align="center">
+  <img src="assets/tiz-logo.png" alt="tiz — Top in Zig" width="360">
+</h1>
 
 Tiz is a terminal system monitor written in Zig for Linux and Apple Silicon
 macOS. It displays CPU, GPU, memory, disk, pressure, network, and process
