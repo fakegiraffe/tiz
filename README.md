@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="assets/tiz-logo.png" alt="tiz — Top in Zig" width="360">
+  <img src="assets/tiz-logo.png" alt="tiz — System monitor made with Zig" width="360">
 </h1>
 
 I wanted to learn Zig, so I built **tiz**, a terminal system monitor heavily
