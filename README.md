@@ -64,3 +64,11 @@ run `./zig-out/bin/tiz -c "$PWD/tiz.example.conf"` on Linux or
 | `q` | Quit outside search. |
 
 See the [macOS notes](docs/MACOS.md) and [engineering guide](docs/README.md).
+
+## No warranty
+
+**This software is provided “as is.” Use it at your own risk.**
+
+To the extent permitted by applicable law, the authors disclaim all warranties,
+express or implied, including warranties of merchantability and fitness for a
+particular purpose.
