@@ -21,6 +21,7 @@ pub fn build(b: *std.Build) void {
     });
     if (target.result.os.tag != .macos) exe.root_module.linkSystemLibrary("z", .{});
     b.installArtifact(exe);
+    b.installFile("man/tiz.1", "share/man/man1/tiz.1");
 
     const run = b.addRunArtifact(exe);
     run.addPassthruArgs();

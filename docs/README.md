@@ -1,5 +1,8 @@
 # Tiz engineering notes
 
+For installation, keyboard controls, and help interpreting the graphs, see
+the [Tiz user manual](MANUAL.md).
+
 This directory records the design and implementation state of **tiz** ("top in
 Zig"). Tiz is a small, responsive Linux system monitor inspired primarily by
 btop and earlier Tiz prototypes.
@@ -15,6 +18,7 @@ CPU cost.
 
 ## Documentation map
 
+- [MANUAL.md](MANUAL.md) — setup, everyday use, and troubleshooting.
 - [ARCHITECTURE.md](ARCHITECTURE.md) — runtime design, data flow, rendering,
   layout, and performance strategy.
 - [CURRENT_STATE.md](CURRENT_STATE.md) — implemented features, controls,

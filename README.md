@@ -6,8 +6,30 @@ I wanted to learn Zig, so I built **tiz**, a terminal system monitor heavily
 inspired by [btop](https://github.com/aristocratos/btop).
 
 Tiz runs on Linux and Apple Silicon macOS. It displays CPU, GPU, memory,
-disk, pressure, network, and process activity. Graphs use the Kitty graphics
-protocol when supported and fall back to Unicode Braille.
+disk, pressure, network, and process activity.
+
+**[User manual](docs/MANUAL.md)** · [Build and run](#build-and-run) ·
+[Controls](#controls) · [Configuration](docs/CONFIGURATION.md)
+
+## Terminal graphics
+
+Tiz is designed for the [Kitty graphics protocol](https://sw.kovidgoyal.net/kitty/graphics-protocol/).
+It draws graphs at the terminal's native pixel resolution, including the
+small histories beside each CPU core and process.
+
+These terminals support Kitty graphics on **both Linux and macOS**.
+
+- [kitty](https://sw.kovidgoyal.net/kitty/)
+- [Ghostty](https://ghostty.org/docs/features)
+- [WezTerm](https://wezterm.org/features.html)
+
+Start with `graph_renderer = auto` in a direct terminal session. Tiz falls
+back to Unicode Braille if it can't detect graphics support or determine
+the exact cell size. See [graph settings and troubleshooting](docs/MANUAL.md#terminal-graphics).
+
+<p align="center">
+  <a href="assets/tiz.png"><img src="assets/tiz.png" width="820" alt="Tiz on Linux showing eight CPU cores, Intel Arc GPU activity, memory, disk and network graphs, and a process table focused on kitty"></a>
+</p>
 
 ## Build and run
 
@@ -19,6 +41,9 @@ zig build test
 zig build -Doptimize=ReleaseFast
 ./zig-out/bin/tiz
 ```
+
+Read the [user manual](docs/MANUAL.md) or open the local command reference
+with `man ./zig-out/share/man/man1/tiz.1`.
 
 Tiz loads `~/.config/tiz/tiz.conf` when present. To try the example settings,
 run `./zig-out/bin/tiz -c "$PWD/tiz.example.conf"` on Linux or
@@ -38,5 +63,4 @@ run `./zig-out/bin/tiz -c "$PWD/tiz.example.conf"` on Linux or
 | `Esc` | Cancel search or browsing and keep the focused process. |
 | `q` | Quit outside search. |
 
-See the [configuration reference](docs/CONFIGURATION.md),
-[macOS notes](docs/MACOS.md), and [engineering guide](docs/README.md).
+See the [macOS notes](docs/MACOS.md) and [engineering guide](docs/README.md).

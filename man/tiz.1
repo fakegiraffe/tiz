@@ -1,0 +1,109 @@
+.TH TIZ 1 "December 2026" "tiz" "User Commands"
+.SH NAME
+tiz \- monitor system resources and processes in a terminal
+.SH SYNOPSIS
+.B tiz
+.RB [ \-c " path" ]
+.br
+.B tiz \-\-sensor\-diagnostics
+.SH DESCRIPTION
+.B tiz
+displays CPU, GPU, memory, disk, pressure, network and process activity
+on Linux and Apple Silicon macOS.
+Run it in a UTF-8 terminal with truecolor support.
+The default sampling interval is one second.
+.SH OPTIONS
+.TP
+.BI "\-c " path
+Read this configuration file instead of the default file.
+The given file must exist.
+.TP
+.BR \-\-sensor\-diagnostics ", " \-\-power\-diagnostics
+On macOS, print a sensor report over ten seconds and exit.
+Run either option on its own.
+.SH KEYS
+.TP
+.B 1 through 7
+Collapse or expand the pane with that number in its border.
+If the GPU pane is absent, memory is pane 2 and processes are pane 6.
+.TP
+.B Left, Right
+Cycle process ordering through CPU lazy, RAM, PID and Name.
+.TP
+.B Up, Down
+Move the process highlight without changing the detail graph.
+.TP
+.B /
+Filter visible process rows as you type.
+Matches are case-insensitive substrings of names, commands, users or PIDs.
+During search, letters and digits are part of the query.
+.TP
+.B Backspace
+Remove the last search character.
+.TP
+.B Enter
+Focus the highlighted PID and clear the filter.
+The detail graph follows that PID across sorting and refreshes.
+.TP
+.B Esc
+Leave search or browsing, clear the highlight and keep the current focus.
+.TP
+.B q
+Quit. During search, press Esc first.
+.SH DISPLAY
+A process using one full CPU core reads about 100% by default.
+A multithreaded process can exceed 100%.
+Set
+.B process_per_core = false
+to measure usage against total CPU capacity.
+.PP
+.B tiz
+is designed for the Kitty graphics protocol.
+The default
+.B graph_renderer = auto
+uses pixel graphs when the terminal supports them and reports exact cell
+dimensions. Otherwise, graphs use Unicode Braille.
+Use
+.B graph_renderer = braille
+to request text graphs explicitly.
+.SH FILES
+.TP
+.I $HOME/.config/tiz/tiz.conf
+Optional configuration, read at startup.
+Write one lowercase key and value per line, separated by an equals sign.
+Put comments beginning with
+.B #
+on their own lines.
+A relative theme path is resolved from the configuration file's directory.
+.SH EXAMPLES
+Run with the default settings or your personal configuration.
+.PP
+.nf
+.RS
+tiz
+.RE
+.fi
+.PP
+Try the Linux example from the source directory.
+.PP
+.nf
+.RS
+tiz \-c "$PWD/tiz.example.conf"
+.RE
+.fi
+.PP
+Sample configuration for a half-second refresh and initial RAM sort.
+.PP
+.nf
+.RS
+refresh_ms = 500
+process_sort = memory
+graph_renderer = auto
+.RE
+.fi
+.SH SEE ALSO
+The user manual in
+.I docs/MANUAL.md
+and the settings reference in
+.I docs/CONFIGURATION.md
+in the source tree.
