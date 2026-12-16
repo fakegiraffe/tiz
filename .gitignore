@@ -1,0 +1,25 @@
+# Zig builds and release bundles
+/.zig-cache/
+/zig-cache/
+/zig-out/
+/dist/
+
+# Local snapshots, notes, and machine-specific files
+/.rollback/
+/a
+/todo
+/.agents/
+/.codex/
+/.aws/
+.DS_Store
+
+# Personal configuration, credentials, and diagnostic output
+/tiz.conf
+/tiz-sensors.txt
+/tiz-intel-gpu-diagnostics.*.txt
+.env
+.env.*
+*.pem
+*.key
+*.token
+.netrc

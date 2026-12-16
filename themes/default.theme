@@ -1,0 +1,90 @@
+# Default tiz theme
+# Colors use six-digit RGB hexadecimal values.
+
+# CPU pane
+color_border = #444444
+color_title = #238FFF
+color_graph = #238FFF
+# Also used for CPU frequency and load average.
+color_graph_mid = #10EE9C
+# Hot end for CPU graphs and high per-core percentages.
+color_graph_high = #FF0080
+color_text = #c8c8c8
+
+# Process table headings and selected-process labels.
+color_process = #10EE9C
+# Process sort arrows.
+color_process_control = #FF9215
+# Temporary arrow-key cursor; Enter commits the process and clears it.
+color_process_cursor_bg = #FF0080
+color_process_cursor_fg = #c8c8c8
+
+# Uniform CPU-temperature rollback bands. The default persistent gradient uses
+# color_inlay_graph, color_graph_mid, and color_graph_high instead.
+color_temperature = #238FFF
+# Yellow warm band.
+color_temperature_warm = #FFD700
+# Orange middle band; also used for CPU power.
+color_temperature_mid = #FF9215
+color_temperature_hot = #FF0000
+color_temperature_high = #FF0080
+
+# Uniform battery rollback bands. The default persistent gradient uses the CPU
+# graph colors instead.
+color_battery_full = #238FFF
+color_battery_high = #FFD700
+color_battery_mid = #FF9215
+color_battery_low = #FF0000
+color_battery_empty = #FF0080
+
+# Battery power-state indicators
+color_battery_charging = #10EE9C
+color_battery_critical = #FF9215
+color_battery_danger = #FF0000
+
+# Per-core inlay
+color_inlay_border = #444444
+color_inlay_label = #c8c8c8
+color_inlay_graph = #238FFF
+color_inlay_percent = #c8c8c8
+color_inlay_idle = #333333
+
+# Memory and swap meters
+color_mem_used = #FF9215
+color_mem_avail = #238FFF
+color_mem_cached = #238FFF
+color_mem_free = #10EE9C
+color_mem_swap_used = #FF9215
+color_mem_swap_free = #10EE9C
+color_mem_bar_bg = #333333
+color_mem_used_compressed = #B06FFF
+
+# Disk capacity and activity
+color_disk_used = #FF9215
+color_disk_used_high = #FF0080
+color_disk_free = #10EE9C
+color_disk_free_high = #238FFF
+color_disk_io = #10EE9C
+# Read/write direction arrows
+color_disk_read = #238FFF
+color_disk_write = #FF0080
+
+# Linux pressure stall meter and mini graph ramp
+color_pressure = #238FFF
+color_pressure_mid = #FF9215
+color_pressure_high = #FF0080
+
+# Network download and upload graph ramps
+color_network_download = #238FFF
+color_network_download_mid = #10EE9C
+color_network_download_high = #FF9215
+color_network_upload = #10EE9C
+color_network_upload_mid = #238FFF
+color_network_upload_high = #FF0080
+
+# GPU graph, dedicated/shared memory, and power meters
+color_gpu = #238FFF
+color_gpu_mid = #10EE9C
+color_gpu_high = #FF0080
+color_gpu_memory = #B06FFF
+color_gpu_power = #FF9215

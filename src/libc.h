@@ -1,0 +1,20 @@
+#include <sys/statvfs.h>
+#include <stdlib.h>
+#ifdef __APPLE__
+#include <mach/mach.h>
+#include <mach/mach_host.h>
+#include <mach/mach_time.h>
+#include <mach/processor_info.h>
+#include <mach/vm_statistics.h>
+#include <sys/sysctl.h>
+#include <sys/mount.h>
+#include <sys/time.h>
+#include <sys/resource.h>
+#include <libproc.h>
+#include <pwd.h>
+#include <net/if.h>
+#include <ifaddrs.h>
+#include <net/if_dl.h>
+#include <net/route.h>
+#include <unistd.h>
+#endif
